@@ -1,0 +1,37 @@
+# version: '3.8'
+
+services:
+  eventservice:
+    build:
+      context: ./services/EventService
+    container_name: eventservice
+    ports:
+      - "5001:8080"
+    environment:
+      - ASPNETCORE_URLS=http://+:8080
+      - ConnectionStrings__DefaultConnection=Data Source=event.db
+
+  notificationservice:
+    build:
+      context: ./services/NotificationService
+    container_name: notificationservice
+    ports:
+      - "5003:8080"
+    environment:
+      - ASPNETCORE_URLS=http://+:8080
+      - ConnectionStrings__DefaultConnection=Data Source=notification.db
+
+  ticketservice:
+    build:
+      context: ./services/TicketService
+    container_name: ticketservice
+    ports:
+      - "5002:8080"
+    environment:
+      - ASPNETCORE_URLS=http://+:8080
+      - ConnectionStrings__DefaultConnection=Data Source=ticket.db
+      - ServiceUrls__EventService=http://eventservice:8080
+      - ServiceUrls__NotificationService=http://notificationservice:8080
+    depends_on:
+      - eventservice
+      - notificationservice
