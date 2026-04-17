@@ -1,8 +1,23 @@
 {
   "version": 2,
-  "dgSpecHash": "GR6RhwZIYcQ=",
+  "dgSpecHash": "pCgKXyBDnKU=",
   "success": true,
   "projectFilePath": "G:\\Conestoga\\PROG3176\\DistributedEventApp\\client\\DemoClient\\DemoClient.csproj",
-  "expectedPackageFiles": [],
-  "logs": []
+  "expectedPackageFiles": [
+    "C:\\Users\\Thw\\.nuget\\packages\\system.net.http.json\\10.0.6\\system.net.http.json.10.0.6.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "message": "PackageReference System.Net.Http.Json will not be pruned. Consider removing this package from your dependencies, as it is likely unnecessary.",
+      "projectPath": "G:\\Conestoga\\PROG3176\\DistributedEventApp\\client\\DemoClient\\DemoClient.csproj",
+      "warningLevel": 1,
+      "filePath": "G:\\Conestoga\\PROG3176\\DistributedEventApp\\client\\DemoClient\\DemoClient.csproj",
+      "libraryId": "System.Net.Http.Json",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
 }
