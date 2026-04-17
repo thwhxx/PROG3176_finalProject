@@ -1,0 +1,14 @@
+G:\Conestoga\PROG3176\DistributedEventApp\client\DemoClient\bin\Debug\net10.0\DemoClient.exe
+G:\Conestoga\PROG3176\DistributedEventApp\client\DemoClient\bin\Debug\net10.0\DemoClient.deps.json
+G:\Conestoga\PROG3176\DistributedEventApp\client\DemoClient\bin\Debug\net10.0\DemoClient.runtimeconfig.json
+G:\Conestoga\PROG3176\DistributedEventApp\client\DemoClient\bin\Debug\net10.0\DemoClient.dll
+G:\Conestoga\PROG3176\DistributedEventApp\client\DemoClient\bin\Debug\net10.0\DemoClient.pdb
+G:\Conestoga\PROG3176\DistributedEventApp\client\DemoClient\obj\Debug\net10.0\DemoClient.GeneratedMSBuildEditorConfig.editorconfig
+G:\Conestoga\PROG3176\DistributedEventApp\client\DemoClient\obj\Debug\net10.0\DemoClient.AssemblyInfoInputs.cache
+G:\Conestoga\PROG3176\DistributedEventApp\client\DemoClient\obj\Debug\net10.0\DemoClient.AssemblyInfo.cs
+G:\Conestoga\PROG3176\DistributedEventApp\client\DemoClient\obj\Debug\net10.0\DemoClient.csproj.CoreCompileInputs.cache
+G:\Conestoga\PROG3176\DistributedEventApp\client\DemoClient\obj\Debug\net10.0\DemoClient.dll
+G:\Conestoga\PROG3176\DistributedEventApp\client\DemoClient\obj\Debug\net10.0\refint\DemoClient.dll
+G:\Conestoga\PROG3176\DistributedEventApp\client\DemoClient\obj\Debug\net10.0\DemoClient.pdb
+G:\Conestoga\PROG3176\DistributedEventApp\client\DemoClient\obj\Debug\net10.0\DemoClient.genruntimeconfig.cache
+G:\Conestoga\PROG3176\DistributedEventApp\client\DemoClient\obj\Debug\net10.0\ref\DemoClient.dll
