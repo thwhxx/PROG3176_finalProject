@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/client/">
+    <Project Path="client/DemoClient/DemoClient.csproj" />
+  </Folder>
+  <Folder Name="/services/">
+    <Project Path="services/EventService/EventService.csproj" />
+    <Project Path="services/NotificationService/NotificationService.csproj" />
+    <Project Path="services/TicketService/TicketService.csproj" />
+  </Folder>
+</Solution>
